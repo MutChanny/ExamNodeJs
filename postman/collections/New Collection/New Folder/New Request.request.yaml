@@ -1,0 +1,20 @@
+$kind: http-request
+url: http://localhost:3001/api/students
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "name": "maylo",
+        "age": 20,
+        "gender": "Male",
+        "email": "maylo@gmail.com",
+        "fatherName": "Father maylo",
+        "motherName": "Mother maylo",
+        "address": "Phnom Penh",
+        "username": "maylo",
+        "password": "password123"
+    }
+order: 1000

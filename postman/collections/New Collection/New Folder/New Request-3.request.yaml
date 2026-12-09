@@ -1,0 +1,5 @@
+$kind: http-request
+name: New Request
+url: http://localhost:3001/api/students/6b19409377b7e733634c5716
+method: PUT
+order: 4000
